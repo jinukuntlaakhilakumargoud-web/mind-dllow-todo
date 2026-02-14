@@ -1,0 +1,5 @@
+{
+  "name": "MindFlow - AI Workflow Mind Mapper",
+  "description": "A node-based task management application that combines mind mapping with workflow automation logic, featuring AI-powered task generation.",
+  "requestFramePermissions": []
+}
